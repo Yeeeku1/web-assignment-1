@@ -1,0 +1,8 @@
+{
+  "name": "node-assignment-1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node demo.mjs"
+  }
+}
